@@ -6,7 +6,7 @@ HOSPITAL OPERATIONS ANALYTICS DASHBOARD
 <img width="1882" height="757" alt="Screenshot 2026-12-05 121632" src="https://github.com/user-attachments/assets/d592d9af-f14a-419b-95b7-33068949f468" />
 <img width="1880" height="731" alt="Screenshot 2026-12-05 124933" src="https://github.com/user-attachments/assets/a91b1b5a-7feb-4594-9908-8421733ff7b0" />
 
-
+amazon sales orders
 <img width="1907" height="988" alt="Screenshot 2026-11-30 103831" src="https://github.com/user-attachments/assets/7ec79cb2-f2d9-4809-847b-a065a3e69904" />
 <img width="1912" height="972" alt="Screenshot 2026-11-30 103941" src="https://github.com/user-attachments/assets/c4f7bdce-a9db-4d53-a513-909278f08bf9" />
 <img width="1108" height="963" alt="Screenshot 2026-11-30 104304" src="https://github.com/user-attachments/assets/b730a764-0131-4598-8c99-da29fe292e93" />
